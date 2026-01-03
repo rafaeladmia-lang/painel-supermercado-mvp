@@ -1,0 +1,6 @@
+data_movimento,loja,ticket_id,produto,departamento,quantidade,valor_total,estoque_atual,valor_estoque,colaboradores_ativos
+2026-01-01,Loja Centro,0001,Arroz 5kg,Mercearia,10,350.00,120,2160.00,12
+2026-01-01,Loja Centro,0002,Feijão 1kg,Mercearia,8,96.00,80,520.00,12
+2026-01-01,Loja Centro,0003,Carne Bovina,Açougue,5,280.00,40,3200.00,12
+2026-01-01,Loja Centro,0004,Maçã,Hortifruti,12,84.00,60,300.00,12
+2026-01-01,Loja Centro,0005,Refrigerante 2L,Bebidas,6,90.00,50,450.00,12
